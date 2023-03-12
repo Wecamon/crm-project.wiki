@@ -5,8 +5,9 @@ The project aims at creating a comfortable platform for people to make appointme
 ## Project goals
 
 The main goal of the project is to create a web site that contains several essential modules:
-* The appointments management module
-* The business financial module
+* The Homepage landing
+* The Appointments management module
+* The Business financial module
 
 ## Target user groups
 
