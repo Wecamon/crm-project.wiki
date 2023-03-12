@@ -3,7 +3,7 @@
 In the first version, the following functionalities will be available to the users:
 
 1. Home page
-2. Autorization
+2. Authorization
  > a. Registration
 
  > b. Login
